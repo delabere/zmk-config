@@ -24,7 +24,7 @@
           board = "nice_nano";
           shield = "corne_%PART%";
 
-          zephyrDepsHash = "sha256-VIVDGs0nwgWSu4KxYaUPK6SC92dlQR6viePMyQJQQfg=";
+          zephyrDepsHash = "sha256-eD55EVsqSupmmEaR/L3z4/3ln5/sVLVJoHOQLuJZh78=";
 
           meta = {
             description = "ZMK firmware";
